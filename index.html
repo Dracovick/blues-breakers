@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Blues Breakers — Blues-Rock de Laval</title>
-  <meta name="description" content="Blues Breakers Band — groupe de blues-rock de Laval, Québec. Musiciens de blues authentique. Spectacle bénéfice le 27 juin 2026 à La Petite Église de Saint-Eustache. Billets 25 $.">
+  <meta name="description" content="Blues Breakers Band — groupe de blues-rock de Laval, Québec. Blues authentique avec l'énergie du rock. André Arsenault, Alain Poirier, François Constantin, Jean-Claude Roy.">
   <meta name="keywords" content="blues, blues-rock, groupe de blues, musiciens de blues, blues Laval, blues Québec, spectacle blues, show blues, concert blues, blues bénéfice, blues Saint-Eustache, blues Montréal, Blues Breakers, André Arsenault, guitare blues">
   <meta name="author" content="Blues Breakers Band">
   <link rel="canonical" href="https://bluesbreakers.ca/">
@@ -31,52 +31,19 @@
           { "@type": "OrganizationRole", "member": { "@type": "Person", "name": "Jean-Claude Roy" }, "roleName": "Guitariste électrique" }
         ],
         "sameAs": [
+          "https://www.youtube.com/watch?v=_XsJhLI1Mms",
           "https://www.youtube.com/watch?v=wzmB8KGCEJc",
           "https://www.facebook.com/events/1577250010252428/"
         ]
       },
-      {
-        "@type": "MusicEvent",
-        "@id": "https://bluesbreakers.ca/#event-2026",
-        "name": "Blues Breakers — Spectacle bénéfice",
-        "description": "Une soirée de blues-rock intense et rassembleuse au profit de la Fondation québécoise du cancer et de la Société de la SLA du Québec.",
-        "startDate": "2026-06-27T20:00:00-04:00",
-        "endDate": "2026-06-27T23:00:00-04:00",
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "image": "https://bluesbreakers.ca/photos/scene1.jpg",
-        "url": "https://lapetiteeglise.com/event/bluesbreaker-spectacle-benefice/",
-        "performer": { "@id": "https://bluesbreakers.ca/#group" },
-        "location": {
-          "@type": "Place",
-          "name": "La Petite Église",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "271, rue Saint-Eustache",
-            "addressLocality": "Saint-Eustache",
-            "addressRegion": "QC",
-            "postalCode": "J7R 2L9",
-            "addressCountry": "CA"
-          }
-        },
-        "offers": {
-          "@type": "Offer",
-          "price": "25",
-          "priceCurrency": "CAD",
-          "availability": "https://schema.org/InStock",
-          "url": "https://lapetiteeglise.tuxedobillet.com/main/bluesbreakers",
-          "validFrom": "2026-06-01"
-        },
-        "organizer": { "@type": "Organization", "name": "La Petite Église", "url": "https://lapetiteeglise.com" }
-      }
     ]
   }
   </script>
 
   <meta property="og:type"        content="website">
   <meta property="og:url"         content="https://bluesbreakers.ca/">
-  <meta property="og:title"       content="Blues Breakers — Spectacle bénéfice · 27 juin 2026">
-  <meta property="og:description" content="Une soirée de blues-rock intense à La Petite Église de Saint-Eustache. Billets : 25 $. Au profit de la Fondation québécoise du cancer et de la Société de la SLA.">
+  <meta property="og:title"       content="Blues Breakers — Blues-Rock de Laval, Québec">
+  <meta property="og:description" content="Blues authentique avec l'énergie du rock. Quatre musiciens passionnés de Laval — guitare, voix, batterie, basse.">
   <meta property="og:image"       content="https://bluesbreakers.ca/photos/scene2.jpg">
   <meta property="og:image:width"  content="984">
   <meta property="og:image:height" content="737">
@@ -84,8 +51,8 @@
   <meta property="og:site_name"   content="Blues Breakers Band">
 
   <meta name="twitter:card"        content="summary_large_image">
-  <meta name="twitter:title"       content="Blues Breakers — Spectacle bénéfice · 27 juin 2026">
-  <meta name="twitter:description" content="Blues-rock de Laval. La Petite Église, Saint-Eustache. 25 $. Billets en ligne.">
+  <meta name="twitter:title"       content="Blues Breakers — Blues-Rock de Laval, Québec">
+  <meta name="twitter:description" content="Blues authentique avec l'énergie du rock. Groupe de Laval, Québec.">
   <meta name="twitter:image"       content="https://bluesbreakers.ca/photos/scene2.jpg">
 
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
@@ -211,16 +178,6 @@
     .btn-white { background: var(--white); color: var(--blue); }
     .btn-white:hover { background: #f0f4ff; }
 
-    /* Countdown */
-    .countdown { display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap; }
-    .countdown-item {
-      text-align: center; background: rgba(255,255,255,.1); backdrop-filter: blur(4px);
-      border: 1px solid rgba(255,255,255,.15); border-radius: .75rem;
-      padding: .9rem 1.25rem; min-width: 72px;
-    }
-    .countdown-num { display: block; font-family: 'Raleway', sans-serif; font-size: 2.2rem; font-weight: 800; color: var(--white); line-height: 1; }
-    .countdown-label { font-size: .7rem; color: rgba(255,255,255,.6); text-transform: uppercase; letter-spacing: .08em; margin-top: .3rem; }
-
     /* ── Sections ── */
     section { padding: 5rem 1.5rem; }
     .container { max-width: 1100px; margin: 0 auto; }
@@ -228,31 +185,6 @@
     .section-title { font-family: 'Raleway', sans-serif; font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 800; color: var(--navy); line-height: 1.15; margin-bottom: 1rem; }
     .section-sub { color: var(--gray); font-size: 1.05rem; max-width: 580px; }
     .divider { width: 48px; height: 4px; background: var(--amber); border-radius: 2px; margin: 1.2rem 0 2rem; }
-
-    /* ── Spectacle ── */
-    .show-section { background: var(--light); }
-    .show-card {
-      background: var(--white); border-radius: 1.25rem; overflow: hidden;
-      box-shadow: 0 4px 32px rgba(37,99,235,.08);
-      display: grid; grid-template-columns: 1fr 1fr;
-    }
-    .show-image { min-height: 400px; background: url('photos/scene2.jpg') center/cover no-repeat; }
-    .show-info { padding: 3rem; }
-    .show-badge {
-      display: inline-block; background: #fef3c7; color: #92400e;
-      font-size: .75rem; font-weight: 700; letter-spacing: .1em;
-      text-transform: uppercase; padding: .3rem .8rem; border-radius: 1rem; margin-bottom: 1.5rem;
-    }
-    .show-info h3 { font-family: 'Raleway', sans-serif; font-size: 1.9rem; font-weight: 800; color: var(--navy); line-height: 1.2; margin-bottom: 1rem; }
-    .show-details { list-style: none; margin: 1.5rem 0 2rem; display: flex; flex-direction: column; gap: .75rem; }
-    .show-details li { display: flex; align-items: flex-start; gap: .75rem; font-size: .95rem; }
-    .show-details .icon { width: 20px; height: 20px; flex-shrink: 0; margin-top: 2px; color: var(--blue); }
-    .show-causes {
-      background: var(--light); border-radius: .75rem; padding: 1rem 1.25rem;
-      margin-bottom: 2rem; font-size: .9rem; color: var(--gray);
-      border-left: 3px solid var(--blue);
-    }
-    .show-causes strong { color: var(--navy); display: block; margin-bottom: .3rem; }
 
     /* ── À propos ── */
     .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
@@ -288,6 +220,7 @@
 
     /* ── Musique ── */
     .music-section { background: var(--light); }
+    .video-featured { max-width: 1060px; margin: 2rem auto 0; }
     .videos-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 2rem; max-width: 1060px; margin-left: auto; margin-right: auto; }
     .video-item { display: flex; flex-direction: column; gap: .75rem; }
     .video-title { font-family: 'Raleway', sans-serif; font-weight: 600; font-size: 1rem; color: var(--navy); text-align: center; }
@@ -297,17 +230,6 @@
     .yt-frame iframe { width: 100%; height: 100%; border: none; display: block; }
     .yt-link { display: inline-block; margin-top: .6rem; font-size: .82rem; color: var(--gray); transition: color .2s; }
     .yt-link:hover { color: var(--blue); }
-
-    /* ── Billets ── */
-    .tickets-section { background: linear-gradient(135deg, var(--blue) 0%, #1d4ed8 100%); text-align: center; }
-    .tickets-section .section-label { color: rgba(255,255,255,.7); }
-    .tickets-section .section-title { color: var(--white); }
-    .tickets-section .divider { background: var(--amber); margin: 1.2rem auto 2rem; }
-    .tickets-price { font-family: 'Raleway', sans-serif; font-size: 3.5rem; font-weight: 800; color: var(--white); margin-bottom: .5rem; }
-    .tickets-price span { font-size: 1.5rem; font-weight: 400; opacity: .7; }
-    .tickets-desc { color: rgba(255,255,255,.8); margin-bottom: 2rem; font-size: 1.05rem; }
-    .tickets-contact { margin-top: 1.5rem; font-size: .9rem; color: rgba(255,255,255,.6); }
-    .tickets-contact a { color: rgba(255,255,255,.85); text-decoration: underline; }
 
     /* ── Footer ── */
     footer { background: var(--navy); padding: 2.5rem 1.5rem; text-align: center; }
@@ -325,8 +247,6 @@
         position: absolute; top: 64px; left: 0; right: 0;
         background: var(--navy); padding: 1.5rem 2rem; gap: 1rem;
       }
-      .show-card { grid-template-columns: 1fr; }
-      .show-image { min-height: 240px; }
       .about-grid { grid-template-columns: 1fr; gap: 2rem; }
       .about-image { order: -1; }
       .gallery-item:first-child,
@@ -346,12 +266,10 @@
 <nav id="navbar">
   <div class="nav-logo"><a href="#home"><img src="photos/LogoBluesBreakers.jpg" alt="Blues Breakers Band"></a></div>
   <ul class="nav-links" id="navLinks">
-    <li><a href="#show" data-i18n="nav.show">Spectacle</a></li>
     <li><a href="#about" data-i18n="nav.group">Le groupe</a></li>
     <li><a href="#membres" data-i18n="nav.members">Membres</a></li>
     <li><a href="#galerie" data-i18n="nav.photos">Photos</a></li>
     <li><a href="#musique" data-i18n="nav.music">Musique</a></li>
-    <li><a href="#billets" data-i18n="nav.tickets">Billets</a></li>
     <li><a href="mailto:andre.arsenault@outlook.com" data-i18n="nav.contact">Contact</a></li>
   </ul>
   <div class="nav-right">
@@ -387,60 +305,12 @@
     <img src="photos/LogoBluesBreakers.jpg" alt="Blues Breakers Band"
       style="height:300px;width:auto;margin:0 auto 1.5rem;mix-blend-mode:screen;
       filter:drop-shadow(0 0 32px rgba(245,158,11,.45)) drop-shadow(0 0 64px rgba(37,99,235,.3));">
-    <a href="#show" class="hero-tag" id="hero-tag" data-i18n="hero.tag">Spectacle bénéfice · 27 juin 2026</a>
-    <p class="hero-sub" data-i18n="hero.sub">Une soirée intense et rassembleuse — blues authentique avec l'énergie du rock</p>
+    <p class="hero-sub" data-i18n="hero.sub">Blues authentique avec l'énergie du rock — groupe de Laval, Québec</p>
     <div class="hero-cta">
-      <a href="https://lapetiteeglise.tuxedobillet.com/main/bluesbreakers" target="_blank" class="btn btn-primary">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
-        <span data-i18n="hero.cta.tickets">Réserver ma place — 25 $</span>
-      </a>
       <a href="#musique" class="btn btn-outline">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5,3 19,12 5,21 5,3"/></svg>
         <span data-i18n="hero.cta.listen">Écouter le groupe</span>
       </a>
-    </div>
-    <div class="countdown" id="countdown">
-      <div class="countdown-item"><span class="countdown-num" id="cd-j">--</span><div class="countdown-label" data-i18n="cd.days">Jours</div></div>
-      <div class="countdown-item"><span class="countdown-num" id="cd-h">--</span><div class="countdown-label" data-i18n="cd.hours">Heures</div></div>
-      <div class="countdown-item"><span class="countdown-num" id="cd-m">--</span><div class="countdown-label" data-i18n="cd.minutes">Minutes</div></div>
-      <div class="countdown-item"><span class="countdown-num" id="cd-s">--</span><div class="countdown-label" data-i18n="cd.seconds">Secondes</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- Spectacle -->
-<section class="show-section" id="show">
-  <div class="container">
-    <div class="section-label" data-i18n="show.label">Prochain événement</div>
-    <h2 class="section-title" data-i18n="show.title">Spectacle bénéfice<br>27 juin 2026</h2>
-    <div class="divider"></div>
-    <div class="show-card">
-      <div class="show-image"></div>
-      <div class="show-info">
-        <div class="show-badge" data-i18n="show.badge">⭐ Événement spécial</div>
-        <h3 data-i18n="show.h3">Une soirée de blues-rock intense et rassembleuse</h3>
-        <ul class="show-details">
-          <li>
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-            <div data-i18n="show.date"><strong>Samedi 27 juin 2026</strong> à 20h00</div>
-          </li>
-          <li>
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            <div data-i18n="show.venue"><strong>La Petite Église</strong><br>271, rue Saint-Eustache, Saint-Eustache J7R 2L9</div>
-          </li>
-          <li>
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
-            <div data-i18n="show.price"><strong>25 $ — tarif régulier</strong></div>
-          </li>
-        </ul>
-        <div class="show-causes">
-          <strong data-i18n="show.causes.title">💙 Spectacle bénéfice au profit de :</strong>
-          <span data-i18n="show.causes.text">Fondation québécoise du cancer &amp; Société de la SLA du Québec</span>
-        </div>
-        <a href="https://lapetiteeglise.tuxedobillet.com/main/bluesbreakers" target="_blank" class="btn btn-primary" style="font-size:.95rem;" data-i18n="show.btn">
-          Acheter mes billets →
-        </a>
-      </div>
     </div>
   </div>
 </section>
@@ -525,6 +395,18 @@
     <div class="divider"></div>
     <div class="gallery-grid">
       <div class="gallery-item">
+        <img src="photos/show-concert-1.jpg" alt="Blues Breakers en concert — 27 juin 2026" style="object-position: center center;">
+      </div>
+      <div class="gallery-item">
+        <img src="photos/show-concert-2.jpg" alt="Blues Breakers sur scène — 27 juin 2026" style="object-position: center center;">
+      </div>
+      <div class="gallery-item">
+        <img src="photos/show-concert-4.jpg" alt="Sur scène — 27 juin 2026" style="object-position: center top;">
+      </div>
+      <div class="gallery-item" style="grid-column: span 2; aspect-ratio: 16/7;">
+        <img src="photos/show-concert-3.jpg" alt="Blues Breakers sous les lumières — 27 juin 2026" style="object-position: center center;">
+      </div>
+      <div class="gallery-item" style="grid-column: span 2; aspect-ratio: 16/7;">
         <img src="photos/groupe-scene.jpg" alt="Blues Breakers en concert" style="object-position: center top;">
       </div>
       <div class="gallery-item">
@@ -547,8 +429,22 @@
     <h2 class="section-title" data-i18n="music.title">Notre son en vidéo</h2>
     <div class="divider" style="margin-left:auto;margin-right:auto;"></div>
     <p class="section-sub" style="margin:0 auto 0;" data-i18n="music.sub">
-      « Lie to Me » — cover de Jonny Lang. Laissez-vous emporter par l'intensité blues-rock des Blues Breakers.
+      Laissez-vous emporter par l'intensité blues-rock des Blues Breakers.
     </p>
+    <div class="video-featured">
+      <div class="video-item">
+        <div class="video-header">
+          <p class="video-title" data-i18n="music.video0">Découvrez les Blues Breakers — la vidéo officielle du groupe</p>
+        </div>
+        <div class="yt-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/_XsJhLI1Mms"
+            title="Blues Breakers — Vidéo officielle"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen loading="lazy"></iframe>
+        </div>
+        <a href="https://youtu.be/_XsJhLI1Mms" target="_blank" class="yt-link" data-i18n="music.yt">▶ Voir sur YouTube</a>
+      </div>
+    </div>
     <div class="videos-grid">
       <div class="video-item">
         <div class="video-header">
@@ -579,33 +475,11 @@
   </div>
 </section>
 
-<!-- Billets -->
-<section class="tickets-section" id="billets">
-  <div class="container">
-    <div class="section-label" data-i18n="tickets.label">Rejoignez-nous</div>
-    <h2 class="section-title" data-i18n="tickets.title">27 juin 2026 — La Petite Église</h2>
-    <div class="divider"></div>
-    <div class="tickets-price">25 $ <span data-i18n="tickets.per">/ personne</span></div>
-    <p class="tickets-desc" data-i18n="tickets.desc">
-      Billets disponibles en ligne ou au guichet.<br>
-      Les profits sont entièrement versés à la Fondation québécoise du cancer et à la Société de la SLA du Québec.
-    </p>
-    <a href="https://lapetiteeglise.tuxedobillet.com/main/bluesbreakers" target="_blank" class="btn btn-white" style="font-size:1.1rem; padding:1rem 2.5rem;" data-i18n="tickets.btn">
-      Acheter mes billets
-    </a>
-    <p class="tickets-contact" style="margin-top:1.5rem;">
-      <span data-i18n="tickets.box">Billetterie :</span>
-      <a href="tel:4509742787">450 974-2787</a> ·
-      <a href="mailto:billetterie@saint-eustache.ca">billetterie@saint-eustache.ca</a>
-    </p>
-  </div>
-</section>
-
 <!-- Footer -->
 <footer>
   <div><img src="photos/LogoBluesBreakers.jpg" alt="Blues Breakers Band" style="height:56px;width:auto;margin:0 auto 0.5rem;mix-blend-mode:screen;"></div>
   <div class="footer-links">
-    <a href="https://www.youtube.com/watch?v=wzmB8KGCEJc" target="_blank">YouTube</a>
+    <a href="https://youtu.be/_XsJhLI1Mms" target="_blank">YouTube</a>
     <a href="https://www.facebook.com/events/1577250010252428/" target="_blank">Facebook</a>
     <a href="mailto:andre.arsenault@outlook.com" data-i18n="nav.contact">Contact</a>
   </div>
@@ -616,37 +490,14 @@
   /* ── Traductions ── */
   const translations = {
     fr: {
-      'nav.show':    'Spectacle',
       'nav.group':   'Le groupe',
       'nav.members': 'Membres',
       'nav.photos':  'Photos',
       'nav.music':   'Musique',
-      'nav.tickets': 'Billets',
       'nav.contact': 'Contact',
 
-      'hero.tag':         'Spectacle bénéfice · 27 juin 2026',
-      'hero.tag.postshow':'Blues authentique · Québec',
-      'hero.sub':         'Une soirée intense et rassembleuse — blues authentique avec l\'énergie du rock',
-      'hero.cta.tickets': 'Réserver ma place — 25 $',
-      'hero.cta.listen':  'Écouter le groupe',
-
-      'cd.days':    'Jours',
-      'cd.hours':   'Heures',
-      'cd.minutes': 'Minutes',
-      'cd.seconds': 'Secondes',
-      'cd.tonight': '🎸 Ce soir — Bonne soirée !',
-      'cd.thanks':  '✨ Merci à tous d\'être venus !<br><span style="font-size:.9rem;opacity:.7;font-weight:400;">Une soirée inoubliable au profit de causes qui nous tiennent à cœur.</span>',
-
-      'show.label':        'Prochain événement',
-      'show.title':        'Spectacle bénéfice<br>27 juin 2026',
-      'show.badge':        '⭐ Événement spécial',
-      'show.h3':           'Une soirée de blues-rock intense et rassembleuse',
-      'show.date':         '<strong>Samedi 27 juin 2026</strong> à 20h00',
-      'show.venue':        '<strong>La Petite Église</strong><br>271, rue Saint-Eustache, Saint-Eustache J7R 2L9',
-      'show.price':        '<strong>25 $ — tarif régulier</strong>',
-      'show.causes.title': '💙 Spectacle bénéfice au profit de :',
-      'show.causes.text':  'Fondation québécoise du cancer &amp; Société de la SLA du Québec',
-      'show.btn':          'Acheter mes billets →',
+      'hero.sub':        'Blues authentique avec l\'énergie du rock — groupe de Laval, Québec',
+      'hero.cta.listen': 'Écouter le groupe',
 
       'about.label': 'Le groupe',
       'about.title': 'Blues authentique,<br>énergie rock',
@@ -665,53 +516,24 @@
 
       'music.label':  'Écoutez-nous',
       'music.title':  'Notre son en vidéo',
-      'music.sub':    '« Lie to Me » — cover de Jonny Lang. Laissez-vous emporter par l\'intensité blues-rock des Blues Breakers.',
+      'music.sub':    'Laissez-vous emporter par l\'intensité blues-rock des Blues Breakers.',
+      'music.video0': 'Découvrez les Blues Breakers — la vidéo officielle du groupe',
       'music.video1': '« Lie to Me » — cover de Jonny Lang',
       'music.video2': '« Drive » — cover de Joe Bonamassa',
       'music.video2guest': 'Invitée spéciale : Émilie Durocher De Grandpré au violon',
       'music.yt':     '▶ Voir sur YouTube',
 
-      'tickets.label': 'Rejoignez-nous',
-      'tickets.title': '27 juin 2026 — La Petite Église',
-      'tickets.per':   '/ personne',
-      'tickets.desc':  'Billets disponibles en ligne ou au guichet.<br>Les profits sont entièrement versés à la Fondation québécoise du cancer et à la Société de la SLA du Québec.',
-      'tickets.btn':   'Acheter mes billets',
-      'tickets.box':   'Billetterie :',
-
       'footer.sub': '© 2026 Blues Breakers · Blues-Rock de Laval, Québec',
     },
     en: {
-      'nav.show':    'Show',
       'nav.group':   'The Band',
       'nav.members': 'Members',
       'nav.photos':  'Photos',
       'nav.music':   'Music',
-      'nav.tickets': 'Tickets',
       'nav.contact': 'Contact',
 
-      'hero.tag':         'Benefit Concert · June 27, 2026',
-      'hero.tag.postshow':'Authentic Blues · Québec',
-      'hero.sub':         'An intense and unifying evening — authentic blues with the energy of rock',
-      'hero.cta.tickets': 'Reserve my seat — $25',
-      'hero.cta.listen':  'Listen to the band',
-
-      'cd.days':    'Days',
-      'cd.hours':   'Hours',
-      'cd.minutes': 'Minutes',
-      'cd.seconds': 'Seconds',
-      'cd.tonight': '🎸 Tonight — Enjoy the show!',
-      'cd.thanks':  '✨ Thank you all for coming!<br><span style="font-size:.9rem;opacity:.7;font-weight:400;">An unforgettable evening in support of causes close to our hearts.</span>',
-
-      'show.label':        'Next event',
-      'show.title':        'Benefit Concert<br>June 27, 2026',
-      'show.badge':        '⭐ Special Event',
-      'show.h3':           'An intense and unifying blues-rock evening',
-      'show.date':         '<strong>Saturday, June 27, 2026</strong> at 8:00 PM',
-      'show.venue':        '<strong>La Petite Église</strong><br>271 Saint-Eustache Street, Saint-Eustache J7R 2L9',
-      'show.price':        '<strong>$25 — regular admission</strong>',
-      'show.causes.title': '💙 Benefit concert in support of:',
-      'show.causes.text':  'Fondation québécoise du cancer &amp; Société de la SLA du Québec',
-      'show.btn':          'Buy tickets →',
+      'hero.sub':        'Authentic blues with the energy of rock — band from Laval, Québec',
+      'hero.cta.listen': 'Listen to the band',
 
       'about.label': 'The Band',
       'about.title': 'Authentic blues,<br>rock energy',
@@ -730,18 +552,12 @@
 
       'music.label':  'Listen to us',
       'music.title':  'Our sound in video',
-      'music.sub':    '« Lie to Me » — Jonny Lang cover. Let yourself be carried away by the blues-rock intensity of Blues Breakers.',
+      'music.sub':    'Let yourself be carried away by the blues-rock intensity of Blues Breakers.',
+      'music.video0': 'Discover the Blues Breakers — the band’s official video',
       'music.video1': '« Lie to Me » — Jonny Lang cover',
       'music.video2': '« Drive » — Joe Bonamassa cover',
       'music.video2guest': 'Special guest: Émilie Durocher De Grandpré on violin',
       'music.yt':     '▶ Watch on YouTube',
-
-      'tickets.label': 'Join us',
-      'tickets.title': 'June 27, 2026 — La Petite Église',
-      'tickets.per':   '/ person',
-      'tickets.desc':  'Tickets available online or at the box office.<br>All profits go to the Fondation québécoise du cancer and the Société de la SLA du Québec.',
-      'tickets.btn':   'Buy tickets',
-      'tickets.box':   'Box office:',
 
       'footer.sub': '© 2026 Blues Breakers · Blues-Rock from Laval, Québec',
     }
@@ -764,12 +580,6 @@
     document.documentElement.lang = lang;
     localStorage.setItem('bb-lang', lang);
 
-    // Si post-show : mettre à jour la banderole avec la bonne langue
-    const showDate = new Date('2026-06-27T20:00:00-04:00');
-    if (new Date() > showDate) {
-      const heroTag = document.getElementById('hero-tag');
-      if (heroTag) heroTag.innerHTML = t['hero.tag.postshow'];
-    }
   }
 
   /* ── Nav scroll ── */
@@ -780,43 +590,6 @@
     document.getElementById('navbar').style.background =
       window.scrollY > 40 ? 'rgba(26,26,46,0.98)' : 'rgba(26,26,46,0.92)';
   });
-
-  /* ── Post-show & Countdown ── */
-  const showDate = new Date('2026-06-27T20:00:00-04:00');
-
-  const showSection  = document.getElementById('show');
-  const showNavLink  = document.querySelector('a[href="#show"]');
-  const heroTag      = document.getElementById('hero-tag');
-
-  if (new Date() > showDate) {
-    if (showSection)  showSection.style.display = 'none';
-    if (showNavLink)  showNavLink.parentElement.style.display = 'none';
-    if (heroTag)      heroTag.innerHTML = translations[currentLang]['hero.tag.postshow'];
-  }
-
-  function updateCountdown() {
-    const diff = showDate - new Date();
-    const cdEl = document.getElementById('countdown');
-    if (!cdEl) return;
-
-    if (diff <= 0) {
-      const isTonight = (showDate - new Date()) > -86400000;
-      const key = isTonight ? 'cd.tonight' : 'cd.thanks';
-      cdEl.innerHTML = `<div style="color:rgba(255,255,255,.85);font-size:1.15rem;font-family:Raleway,sans-serif;font-weight:700;letter-spacing:.04em;line-height:1.6;">${translations[currentLang][key]}</div>`;
-      return;
-    }
-    const j = Math.floor(diff / 86400000);
-    const h = Math.floor((diff % 86400000) / 3600000);
-    const m = Math.floor((diff % 3600000)  / 60000);
-    const s = Math.floor((diff % 60000)    / 1000);
-    document.getElementById('cd-j').textContent = String(j).padStart(2,'0');
-    document.getElementById('cd-h').textContent = String(h).padStart(2,'0');
-    document.getElementById('cd-m').textContent = String(m).padStart(2,'0');
-    document.getElementById('cd-s').textContent = String(s).padStart(2,'0');
-  }
-
-  updateCountdown();
-  setInterval(updateCountdown, 1000);
 
   /* ── Init langue ── */
   const savedLang = localStorage.getItem('bb-lang') || 'fr';
