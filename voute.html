@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La voûte photos — Blues Breakers Band</title>
+  <meta name="description" content="Toutes les photos des Blues Breakers en spectacle — groupe de blues-rock de Laval, Québec.">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy:  #1a1a2e;
+      --blue:  #2563eb;
+      --amber: #f59e0b;
+      --light: #f0f4ff;
+      --white: #ffffff;
+      --gray:  #64748b;
+      --text:  #1e293b;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif; color: rgba(255,255,255,.85);
+      background: linear-gradient(180deg, #06060f 0%, #12122a 40%, var(--navy) 100%);
+      min-height: 100vh; line-height: 1.6;
+    }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+
+    /* ── Navigation ── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 1rem 2rem;
+      background: rgba(26,26,46,.92);
+      backdrop-filter: blur(8px);
+    }
+    .nav-logo img { height: 42px; width: auto; mix-blend-mode: screen; display: block; }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { color: rgba(255,255,255,.8); font-size: .9rem; font-weight: 500; transition: color .2s; }
+    .nav-links a:hover { color: var(--amber); }
+    .nav-right { display: flex; align-items: center; gap: 1.25rem; }
+    .lang-switch { display: flex; align-items: center; gap: .2rem; }
+    .lang-btn {
+      background: none; border: none; cursor: pointer;
+      font-size: .8rem; font-weight: 700; letter-spacing: .06em;
+      color: rgba(255,255,255,.4); padding: .25rem .45rem; border-radius: .3rem;
+      transition: color .2s; font-family: 'Raleway', sans-serif;
+    }
+    .lang-btn.active { color: var(--amber); }
+    .lang-btn:hover:not(.active) { color: rgba(255,255,255,.75); }
+    .lang-sep { color: rgba(255,255,255,.2); font-size: .7rem; user-select: none; }
+
+    /* ── En-tête ── */
+    .vault-header { padding: 8rem 2rem 2.5rem; text-align: center; max-width: 1200px; margin: 0 auto; }
+    .section-label {
+      font-size: .8rem; font-weight: 700; letter-spacing: .18em;
+      text-transform: uppercase; color: var(--amber); margin-bottom: .75rem;
+    }
+    .vault-header h1 {
+      font-family: 'Raleway', sans-serif; font-weight: 800;
+      font-size: clamp(2rem, 5vw, 3.2rem); color: var(--white); line-height: 1.1;
+    }
+    .divider { width: 60px; height: 3px; background: var(--blue); margin: 1.25rem auto 1rem; border-radius: 2px; }
+    .vault-sub { color: rgba(255,255,255,.55); font-size: 1rem; max-width: 560px; margin: 0 auto; }
+    .back-link {
+      display: inline-flex; align-items: center; gap: .4rem;
+      margin-top: 1.5rem; color: rgba(255,255,255,.6); font-size: .9rem; font-weight: 500;
+      transition: color .2s;
+    }
+    .back-link:hover { color: var(--amber); }
+
+    /* ── Événements & grille ── */
+    .vault-events { max-width: 1200px; margin: 0 auto; padding: 0 2rem 5rem; }
+    .event-block { margin-top: 2.5rem; }
+    .event-title {
+      font-family: 'Raleway', sans-serif; font-weight: 700;
+      font-size: 1.35rem; color: var(--white); margin-bottom: .35rem;
+    }
+    .event-count { color: rgba(255,255,255,.4); font-size: .85rem; margin-bottom: 1.25rem; }
+    .vault-grid { columns: 4 240px; column-gap: 1rem; }
+    .vault-grid a {
+      display: block; margin-bottom: 1rem; border-radius: .6rem; overflow: hidden;
+      cursor: zoom-in; break-inside: avoid; position: relative;
+      background: rgba(255,255,255,.04);
+    }
+    .vault-grid img {
+      width: 100%; transition: transform .35s, filter .35s;
+      filter: brightness(.96);
+    }
+    .vault-grid a:hover img { transform: scale(1.035); filter: brightness(1.05); }
+
+    /* ── Visionneuse ── */
+    .lightbox {
+      position: fixed; inset: 0; z-index: 200;
+      background: rgba(4,4,12,.96);
+      display: none; align-items: center; justify-content: center;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 92vw; max-height: 86vh;
+      border-radius: .4rem; box-shadow: 0 10px 60px rgba(0,0,0,.7);
+      user-select: none;
+    }
+    .lb-btn {
+      position: absolute; top: 50%; transform: translateY(-50%);
+      background: rgba(255,255,255,.08); border: none; color: var(--white);
+      width: 52px; height: 52px; border-radius: 50%; font-size: 1.5rem;
+      cursor: pointer; transition: background .2s; z-index: 2;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .lb-btn:hover { background: rgba(245,158,11,.35); }
+    .lb-prev { left: 1.25rem; }
+    .lb-next { right: 1.25rem; }
+    .lb-close {
+      position: absolute; top: 1.25rem; right: 1.25rem;
+      background: rgba(255,255,255,.08); border: none; color: var(--white);
+      width: 44px; height: 44px; border-radius: 50%; font-size: 1.25rem;
+      cursor: pointer; transition: background .2s; z-index: 2;
+    }
+    .lb-close:hover { background: rgba(245,158,11,.35); }
+    .lb-counter {
+      position: absolute; bottom: 1.25rem; left: 50%; transform: translateX(-50%);
+      color: rgba(255,255,255,.6); font-size: .9rem; letter-spacing: .08em;
+      font-family: 'Raleway', sans-serif; font-weight: 600;
+    }
+
+    /* ── Pied de page ── */
+    footer { text-align: center; padding: 2.5rem 2rem; background: rgba(0,0,0,.35); }
+    .footer-sub { color: rgba(255,255,255,.35); font-size: .82rem; }
+
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .vault-header { padding: 7rem 1.25rem 2rem; }
+      .vault-events { padding: 0 1.25rem 4rem; }
+      .lb-btn { width: 44px; height: 44px; font-size: 1.2rem; }
+      .lb-prev { left: .5rem; }
+      .lb-next { right: .5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Nav -->
+<nav id="navbar">
+  <div class="nav-logo"><a href="index.html"><img src="photos/LogoBluesBreakers.jpg" alt="Blues Breakers Band"></a></div>
+  <ul class="nav-links">
+    <li><a href="index.html#about" data-i18n="nav.group">Le groupe</a></li>
+    <li><a href="index.html#membres" data-i18n="nav.members">Membres</a></li>
+    <li><a href="index.html#galerie" data-i18n="nav.photos">Photos</a></li>
+    <li><a href="index.html#musique" data-i18n="nav.music">Musique</a></li>
+    <li><a href="mailto:andre.arsenault@outlook.com" data-i18n="nav.contact">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang-switch">
+      <button class="lang-btn active" id="btn-fr" onclick="setLang('fr')">FR</button>
+      <span class="lang-sep">|</span>
+      <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+    </div>
+  </div>
+</nav>
+
+<!-- En-tête -->
+<header class="vault-header">
+  <div class="section-label" data-i18n="vault.label">La voûte</div>
+  <h1 data-i18n="vault.title">Toutes nos photos</h1>
+  <div class="divider"></div>
+  <p class="vault-sub" data-i18n="vault.sub">Les Blues Breakers en spectacle, croqués sur le vif. Cliquez sur une photo pour l'agrandir.</p>
+  <a class="back-link" href="index.html" data-i18n="vault.back">← Retour à l'accueil</a>
+</header>
+
+<!-- Événements (grilles générées par JS) -->
+<main class="vault-events" id="vaultEvents"></main>
+
+<!-- Visionneuse -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+  <button class="lb-close" id="lbClose" aria-label="Fermer">✕</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Photo précédente">‹</button>
+  <img id="lbImg" src="" alt="">
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Photo suivante">›</button>
+  <div class="lb-counter" id="lbCounter"></div>
+</div>
+
+<footer>
+  <div class="footer-sub" data-i18n="footer.sub">© 2026 Blues Breakers · Blues-Rock de Laval, Québec</div>
+</footer>
+
+<script>
+  /* ══════════════════════════════════════════════════════════════════
+     POUR AJOUTER DES PHOTOS :
+     1. Déposer les versions optimisées dans photos/voute/<événement>/full/
+        et les vignettes dans photos/voute/<événement>/thumb/
+        (mêmes noms de fichiers .jpg dans les deux dossiers)
+     2. Ajouter les noms de fichiers (sans .jpg) dans la liste `photos`
+        de l'événement ci-dessous — ou créer un nouvel événement.
+     ══════════════════════════════════════════════════════════════════ */
+  const EVENTS = [
+    {
+      dir: 'photos/voute/2026-06-27',
+      title: { fr: 'Spectacle du 27 juin 2026', en: 'June 27, 2026 Show' },
+      photos: [
+        'dsc00022', 'dsc00044', 'dsc00049', 'dsc00056', 'dsc00063',
+        'dsc00079', 'dsc00119', 'dsc00120', 'dsc00183', 'dsc00201',
+        'dsc00224', 'dsc00260', 'dsc00268', 'dsc00291', 'dsc00299'
+      ]
+    }
+  ];
+
+  /* ── Traductions ── */
+  const translations = {
+    fr: {
+      'nav.group':   'Le groupe',
+      'nav.members': 'Membres',
+      'nav.photos':  'Photos',
+      'nav.music':   'Musique',
+      'nav.contact': 'Contact',
+      'vault.label': 'La voûte',
+      'vault.title': 'Toutes nos photos',
+      'vault.sub':   'Les Blues Breakers en spectacle, croqués sur le vif. Cliquez sur une photo pour l\'agrandir.',
+      'vault.back':  '← Retour à l\'accueil',
+      'vault.photos': 'photos',
+      'footer.sub':  '© 2026 Blues Breakers · Blues-Rock de Laval, Québec',
+    },
+    en: {
+      'nav.group':   'The Band',
+      'nav.members': 'Members',
+      'nav.photos':  'Photos',
+      'nav.music':   'Music',
+      'nav.contact': 'Contact',
+      'vault.label': 'The Vault',
+      'vault.title': 'All our photos',
+      'vault.sub':   'Blues Breakers on stage, captured live. Click a photo to enlarge it.',
+      'vault.back':  '← Back to home',
+      'vault.photos': 'photos',
+      'footer.sub':  '© 2026 Blues Breakers · Blues-Rock from Laval, Québec',
+    }
+  };
+
+  let currentLang = 'fr';
+
+  function setLang(lang) {
+    currentLang = lang;
+    const t = translations[lang];
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      if (t[key] !== undefined) el.innerHTML = t[key];
+    });
+    document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.documentElement.lang = lang;
+    localStorage.setItem('bb-lang', lang);
+    renderEventTitles();
+  }
+
+  /* ── Liste plate de toutes les photos (pour la visionneuse) ── */
+  const ALL = [];
+  EVENTS.forEach(ev => ev.photos.forEach(name => {
+    ALL.push({ full: `${ev.dir}/full/${name}.jpg`, thumb: `${ev.dir}/thumb/${name}.jpg`, ev });
+  }));
+
+  /* ── Rendu des grilles ── */
+  function renderEvents() {
+    const root = document.getElementById('vaultEvents');
+    root.innerHTML = '';
+    let idx = 0;
+    EVENTS.forEach(ev => {
+      const block = document.createElement('section');
+      block.className = 'event-block';
+      const h2 = document.createElement('h2');
+      h2.className = 'event-title';
+      h2.dataset.evTitle = '1';
+      block.appendChild(h2);
+      const count = document.createElement('div');
+      count.className = 'event-count';
+      count.dataset.evCount = ev.photos.length;
+      block.appendChild(count);
+      const grid = document.createElement('div');
+      grid.className = 'vault-grid';
+      ev.photos.forEach(name => {
+        const i = idx++;
+        const a = document.createElement('a');
+        a.href = `${ev.dir}/full/${name}.jpg`;
+        a.addEventListener('click', e => { e.preventDefault(); openLightbox(i); });
+        const img = document.createElement('img');
+        img.src = `${ev.dir}/thumb/${name}.jpg`;
+        img.loading = 'lazy';
+        img.alt = `Blues Breakers — photo ${i + 1}`;
+        a.appendChild(img);
+        grid.appendChild(a);
+      });
+      block.appendChild(grid);
+      root.appendChild(block);
+    });
+    renderEventTitles();
+  }
+
+  function renderEventTitles() {
+    const blocks = document.querySelectorAll('.event-block');
+    blocks.forEach((block, i) => {
+      const ev = EVENTS[i];
+      block.querySelector('.event-title').textContent = ev.title[currentLang];
+      block.querySelector('.event-count').textContent =
+        `${ev.photos.length} ${translations[currentLang]['vault.photos']}`;
+    });
+  }
+
+  /* ── Visionneuse ── */
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lbImg');
+  const lbCounter = document.getElementById('lbCounter');
+  let current = 0;
+
+  function openLightbox(i) {
+    current = i;
+    showCurrent();
+    lb.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox() {
+    lb.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  function showCurrent() {
+    lbImg.src = ALL[current].full;
+    lbImg.alt = `Blues Breakers — photo ${current + 1}`;
+    lbCounter.textContent = `${current + 1} / ${ALL.length}`;
+    // Précharge les voisines
+    [current - 1, current + 1].forEach(j => {
+      if (j >= 0 && j < ALL.length) { const im = new Image(); im.src = ALL[j].full; }
+    });
+  }
+  function nav(delta) {
+    current = (current + delta + ALL.length) % ALL.length;
+    showCurrent();
+  }
+
+  document.getElementById('lbPrev').addEventListener('click', e => { e.stopPropagation(); nav(-1); });
+  document.getElementById('lbNext').addEventListener('click', e => { e.stopPropagation(); nav(1); });
+  document.getElementById('lbClose').addEventListener('click', closeLightbox);
+  lb.addEventListener('click', e => { if (e.target === lb) closeLightbox(); });
+
+  document.addEventListener('keydown', e => {
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') closeLightbox();
+    else if (e.key === 'ArrowLeft') nav(-1);
+    else if (e.key === 'ArrowRight') nav(1);
+  });
+
+  /* Balayage tactile */
+  let touchX = null;
+  lb.addEventListener('touchstart', e => { touchX = e.changedTouches[0].clientX; }, { passive: true });
+  lb.addEventListener('touchend', e => {
+    if (touchX === null) return;
+    const dx = e.changedTouches[0].clientX - touchX;
+    if (Math.abs(dx) > 50) nav(dx > 0 ? -1 : 1);
+    touchX = null;
+  }, { passive: true });
+
+  /* ── Init ── */
+  renderEvents();
+  setLang(localStorage.getItem('bb-lang') || 'fr');
+</script>
+</body>
+</html>
